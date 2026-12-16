@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "skinned_lanterns:item/snowman_lantern_block"
+  }
+}

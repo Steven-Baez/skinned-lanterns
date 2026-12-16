@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "skinned_lanterns",
+  "version": "${version}",
+  "name": "Skinned Lanterns",
+  "description": "Adds vibrant lanterns that bring a new level of light and cheer to your world!",
+  "authors": [
+    "Nuxnux",
+    "Evo",
+    "Stvrxboy"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/skinned-lanterns",
+    "sources": "https://github.com/Steven-Baez/skinned-lanterns"
+  },
+  "license": "MIT",
+  "icon": "assets/skinned_lanterns/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.stvrxboy.skinned_lanterns.core.SkinnedLanterns"
+    ],
+    "client": [
+      "me.stvrxboy.skinned_lanterns.client.Skinned_lanternsClient"
+    ]
+  },
+  "mixins": [
+    "skinned_lanterns.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

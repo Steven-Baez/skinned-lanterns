@@ -1,0 +1,270 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/bee_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/blinky_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/blue_jellyfish_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/carrot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/clyde_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/creeper_ender_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/creeper_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/creeper_soul_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ghost_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/guardien_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/honey_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/inky_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/jack_o_lantern_ender_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/jack_o_lantern_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/jack_o_lantern_soul_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/jellyfish_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_black_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_blue_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_brown_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_cyan_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_gray_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_green_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_light_blue_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_light_gray_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_lime_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_magenta_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_orange_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_pink_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_purple_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_red_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_white_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/ornament_yellow_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/pacman_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_black_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_blue_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_brown_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_cyan_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_gray_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_green_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_light_blue_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_light_gray_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_lime_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_magenta_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_orange_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_pink_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_purple_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_red_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_white_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/paper_yellow_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/pinky_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/present_green_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/present_red_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/pufferfish_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/skeleton_ender_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/skeleton_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/skeleton_soul_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/slime_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/tiny_potato_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/wither_skeleton_ender_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/wither_skeleton_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/wither_skeleton_soul_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/zombie_ender_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/zombie_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "skinned_lanterns:blocks/zombie_soul_lantern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:block/iron_chain",
+      "sprite": "minecraft:block/chain"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/snow_golem/snow_golem",
+      "sprite": "minecraft:entity/snow_golem"
+    }
+  ]
+}

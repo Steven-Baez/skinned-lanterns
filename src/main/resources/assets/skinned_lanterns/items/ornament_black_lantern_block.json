@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "skinned_lanterns:item/ornament_black_lantern_block"
+  }
+}
